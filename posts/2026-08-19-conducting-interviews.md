@@ -67,7 +67,7 @@ Key Topics: Teamwork, Cultural, Design
 - Testing / Validation
 
 
----
+————————————————————————————————————————————————————————————————
 
 # Interview (30m) 12:15-12:45
 
@@ -107,19 +107,19 @@ What do you think are the biggest challenges for Acme Corp?
 	_Looking for good insights based on asking questions and listening during the loop, being open and honest about what the challenges will be, but most of all a very positive and enthusiastic attitude/tone._
 
 
----
+————————————————————————————————————————————————————————————————
 
 # Exercise (35m) 12:30-1:05
 
 
 
----
+————————————————————————————————————————————————————————————————
 
 # Questions for Me (10m)
 
 
 
----
+————————————————————————————————————————————————————————————————
 
 # Summary
 
