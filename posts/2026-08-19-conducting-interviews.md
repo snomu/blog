@@ -61,64 +61,74 @@ Key Topics: Teamwork, Cultural, Design
     
 # Goals
 
-- Can they handle complex workflows?
-- What is their experience with new product vs optimizing existing?
-- How do they test / validate? Do they?
-- Do they think about design systems / scalable design?
-  
-————————————————————————————————————————————————————————————————————————————————————
+- Design Systems / Scalable Design
+- Complex Workflows
+- Optimization vs New Product
+- Testing / Validation
 
-# Interview (15m) 12:15-12:30
 
-Lets talk about your background. What are you particularly good at as a UX Designer? Where are you the least strong?
+---
 
-_What is your favorite part of being a designer? Least favorite?_
+# Interview (30m) 12:15-12:45
 
-_What are your most important UX tenets?_
+- My Intro
 
-Can you give me an example of a complex interaction design problem you worked on?
 
-_(Was a structured design process followed?)_
+- Their Intro
 
-_Would you change the process if you had a chance to do the project again?_
 
-_Looking for a good design and thought process and the flexibility to adapt._
+- Let's talk about your skillset.
 
-Let's talk about the project you worked on that had the most number of team members.
+	_What are you particularly good at as a UX Designer? Where are you the least strong?_
 
-_Can you give an example of a situation in which your design direction was challen_Can you give an example of getting into a conflict with a peer? How did you work
+	_Examples: Research/Discovery, UX Design, Visual Design, Testing, Engineering, Management_
 
-_What do you look for in your team members? Dive deep into a collaboration example._
+	_Looking for transparency and humility._
+
+
+- Let's talk about a tough interaction design problem you worked on.
+
+	_Looking for a good design and thought process and the ability to adjust it based on the needs of the project._
+
+	_Would you change the process if you had a chance to do the project again?_
+
+
+- Let's talk about a time your design direction was challenged.
+
+	_Looking for solid story around integrating the feedback._
+
+	_Can you give an example of getting into a conflict with a peer? How did you resolve it? (Looking for ability to understand different perspectives and good conflict resolution skills.)_
+
+	_What do you look for in your team members? Dive deep into a collaboration example._
+
 
 What do you think are the biggest challenges for Acme Corp?
 
-_Looking for good insights based on asking questions and listening during the loop
+	_Looking for good insights based on asking questions and listening during the loop, being open and honest about what the challenges will be, but most of all a very positive and enthusiastic attitude/tone._
 
-————————————————————————————————————————————————————————————————————————————————————
+
+---
 
 # Exercise (35m) 12:30-1:05
-Coffee Shop
-Imagine a coffee shop has asked you to design an order management system for them. How
-- UX Complexity
-- Data Considerations
-- Team Sport
-- Pro Users
-Defined users and use cases?
-Context of use? Time, Location, Device, Team.
-Business considerations? Size? Location?
-ASK WHY
-PUSH FOR ALTERNATE SOLUTIONS
-————————————————————————————————————————————————————————————————————————————————————
+
+
+
+---
+
 # Questions for Me (10m)
-————————————————————————————————————————————————————————————————————————————————————
+
+
+
+---
+
 # Summary
+
 Hire. John Smith nailed it lorem ipsum dolor sit amet.
-----------------
-GREEN FLAGS
---------------------------------
-YELLOW FLAGS
-----------------
-----------------
-RED FLAGS
-----------------
+
+## Green Flags
+
+## Yellow Flags
+
+## Red Flags
+
 ```
