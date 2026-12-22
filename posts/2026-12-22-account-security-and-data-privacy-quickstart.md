@@ -2,8 +2,8 @@
 
 The intended audience of this document are non-technical everyday folks who prefer simple instructions over comprehensive explanations and nuance. The audience is not someone being actively targeted or surveilled. The document purpose is to harden both account security and data privacy with minimal inconvenience. The purpose is not to have the most secure and private setup possible. Two topics will be covered:
 
-1. [Securing logins using 1Password, Passkeys, & MFA]
-2. [Minimizing data leakage using Firefox, Signal, and more]
+1. [Securing logins using 1Password, Passkeys, & MFA](#securing-logins-using-1password-passkeys--mfa)
+2. [Minimizing data leakage using Firefox, Signal, and more](#minimizing-data-leakage-using-firefox-signal-and-more)
 
 ---
 
