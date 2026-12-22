@@ -16,7 +16,7 @@
 
 ## Theory & Principles
 
-1. **Social Norms vs Market Norms.** People apply two different sets of rules to a request. Social norms cover friendship, favors, and reciprocity. Market norms cover transactions, payment, and fair exchange. Once something is framed as a transaction, people switch to cost-benefit thinking, and their willingness to help generally drops. In a study by Arielly, people worked harder for no pay than for a small payment. “Refer me to this job” feels like a market request. “Can I get your perspective?” feels like a personal favor, and people agree to those much more easily.
+1. **Social Norms vs Market Norms.** People apply two different sets of rules to a request. Social norms cover friendship, favors, and reciprocity. Market norms cover transactions, payment, and fair exchange. Once something is framed as a transaction, people switch to cost-benefit thinking, and their willingness to help generally drops. In a study by Ariely, people worked harder for no pay than for a small payment. “Refer me to this job” feels like a market request. “Can I get your perspective?” feels like a personal favor, and people agree to those much more easily.
 2. **Treat job hunting as a design project.** Be human-centered. process to job hunting. Apply rapid-prototyping & iterative improvement to your portfolio.
 3. **Know thyself.** Do the thing you don't want to do. Just do it.
 
